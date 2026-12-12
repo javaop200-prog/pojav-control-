@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MCPE Control Overlay</string>
+    <string name="a11y_desc">Fallback input backend: dispatches tap and swipe gestures for the on-screen control overlay. It does not read screen content.</string>
+</resources>
